@@ -1,0 +1,2 @@
+# Design-and-Fabrication-of-Solid-Material-Based-Portable-Thermal-Battery
+In this project we have designed and fabricated a solid material based portable thermal battery, where sand acts as solid material to store heat energy and it is covered by glasswool as insulator. Nichrome wire is used to heat the sand. various softwares like solidworks, ansys, fusion360 are used to design and to do thermal analysis on this project
